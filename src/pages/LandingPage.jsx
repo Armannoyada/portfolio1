@@ -65,7 +65,7 @@ export function LandingPage() {
             </span>
           </h1>
           <p className="text-lg sm:text-xl text-text-secondary dark:text-gray-400 font-body mb-8 max-w-2xl mx-auto px-4">
-            Senior Frontend Engineer & UI/UX Product Designer
+            UI/UX Product Designer & Frontend Engineer
           </p>
           
           {/* Social Icons - Mobile Only */}

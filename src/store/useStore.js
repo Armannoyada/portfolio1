@@ -1,10 +1,13 @@
 import { create } from 'zustand';
 
 export const useStore = create((set) => {
-  // Load initial theme from localStorage
+  // Load initial theme from localStorage, default to dark mode
   const savedTheme = typeof window !== 'undefined' 
-    ? localStorage.getItem('portfolio-theme') === 'dark' 
-    : false;
+    ? localStorage.getItem('portfolio-theme')
+    : null;
+  
+  // Default to dark mode if no saved preference
+  const initialDarkMode = savedTheme === null ? true : savedTheme === 'dark';
 
   return {
     // Chart type state - applies globally to all charts
@@ -19,8 +22,8 @@ export const useStore = create((set) => {
     activeCategory: null,
     setActiveCategory: (category) => set({ activeCategory: category }),
 
-    // Theme state - dark or light mode
-    isDarkMode: savedTheme,
+    // Theme state - dark mode by default
+    isDarkMode: initialDarkMode,
     toggleTheme: () => set((state) => {
       const newTheme = !state.isDarkMode;
       if (typeof window !== 'undefined') {
