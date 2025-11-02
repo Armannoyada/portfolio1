@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "title": "Plant Disease Detection AI",
+    "category": "AI/ML",
+    "start": "2024-01",
+    "end": "2024-12",
+    "level": 85,
+    "description": "AI-powered plant disease detection system built with Python and TensorFlow. Uses deep learning models to identify plant diseases from images with high accuracy.",
+    "tools": ["Python", "TensorFlow", "Machine Learning", "OpenCV", "NumPy"],
+    "link": "https://github.com/Armannoyada/plant-deasase-detection-ai-models",
+    "demoLink": "",
+    "metrics": {
+      "accuracy": "90%+",
+      "diseases": "20+",
+      "images": "5K+"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Mahalaxmi Interior Design Website",
+    "category": "Web Development",
+    "start": "2024-01",
+    "end": "2024-12",
+    "level": 88,
+    "description": "Professional interior design portfolio website showcasing projects, services, and client testimonials. Clean, modern design with smooth animations.",
+    "tools": ["HTML", "CSS", "JavaScript", "Responsive Design", "UI/UX"],
+    "link": "",
+    "demoLink": "https://mahalaxmiart.in/",
+    "metrics": {
+      "pages": "10+",
+      "performance": "95/100",
+      "mobile": "Fully Responsive"
+    }
+  },
+  {
+    "id": 3,
+    "title": "StuQuiz - Quiz Platform",
+    "category": "Full Stack",
+    "start": "2025-01",
+    "end": "2025-03",
+    "level": 92,
+    "description": "Complete quiz platform with UI/UX design in Figma and frontend built with React.js. Features interactive quizzes, scoring, leaderboards, and user management.",
+    "tools": ["React.js", "Figma", "JavaScript", "UI/UX Design", "REST API"],
+    "link": "",
+    "demoLink": "https://www.stuquiz.com/",
+    "metrics": {
+      "users": "1,000+",
+      "quizzes": "50+",
+      "rating": "4.5/5"
+    }
+  },
+  {
+    "id": 4,
+    "title": "StuCare App",
+    "category": "UI/UX Design",
+    "start": "2025-01",
+    "end": "2025-03",
+    "level": 90,
+    "description": "Comprehensive UI/UX design for student care application. Confidential project focusing on student wellness, scheduling, and resource management.",
+    "tools": ["Figma", "Adobe XD", "UI/UX Design", "Prototyping", "User Research"],
+    "link": "",
+    "demoLink": "",
+    "metrics": {
+      "screens": "40+",
+      "flows": "15+",
+      "iterations": "5+"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Real Estate Brokers Website",
+    "category": "Full Stack",
+    "start": "2025-01",
+    "end": "2025-04",
+    "level": 94,
+    "description": "Complete real estate platform with UI/UX design and full-stack development using React and PHP. Features property listings, search filters, contact forms, and admin panel.",
+    "tools": ["React", "PHP", "MySQL", "Figma", "UI/UX Design", "Responsive Design"],
+    "link": "",
+    "demoLink": "https://aaranhome.com/",
+    "metrics": {
+      "properties": "200+",
+      "visits": "5K/month",
+      "performance": "92/100"
+    }
+  },
+  {
+    "id": 6,
+    "title": "247 Gym Website",
+    "category": "Frontend + Design",
+    "start": "2025-02",
+    "end": "2025-04",
+    "level": 87,
+    "description": "Modern fitness center website with complete UI/UX design and frontend development. Features class schedules, membership plans, trainer profiles, and responsive design.",
+    "tools": ["React.js", "Figma", "CSS", "JavaScript", "UI/UX Design", "Framer Motion"],
+    "link": "",
+    "demoLink": "https://247gym.vercel.app/",
+    "metrics": {
+      "pages": "8+",
+      "animations": "20+",
+      "mobile": "100% Responsive"
+    }
+  }
+]

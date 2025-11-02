@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "UI/UX Designer",
+    "company": "Stucare Innovation and Creation Pvt Ltd",
+    "category": "Full-time",
+    "start": "2025-04",
+    "end": "2025-11",
+    "level": 90,
+    "description": "Currently working as UI/UX Designer, creating user-centered designs for innovative digital products. Responsible for designing intuitive interfaces and enhancing user experience across platforms.",
+    "tools": ["Figma", "Adobe XD", "UI/UX Design", "Prototyping", "User Research", "Design Systems"],
+    "link": "https://www.stucares.com",
+    "responsibilities": [
+      "Design user interfaces for web and mobile applications",
+      "Conduct user research and usability testing",
+      "Create wireframes, mockups, and interactive prototypes",
+      "Collaborate with development team for implementation",
+      "Maintain and evolve design system"
+    ],
+    "achievements": [
+      "Designed multiple successful products",
+      "Improved user engagement through better UX",
+      "Established design workflow and processes"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Client Success Manager",
+    "company": "Ask Studio",
+    "category": "Full-time",
+    "start": "2024-12",
+    "end": "2025-03",
+    "level": 85,
+    "description": "Managed client relationships and ensured successful project delivery at Ask Studio, a creative digital agency. Bridged communication between clients and development teams.",
+    "tools": ["Client Management", "Project Management", "Communication", "Problem Solving", "CRM"],
+    "link": "https://www.askstudio.agency/",
+    "responsibilities": [
+      "Managed client accounts and relationships",
+      "Coordinated between clients and internal teams",
+      "Ensured timely project delivery and client satisfaction",
+      "Handled client feedback and requirements",
+      "Conducted project meetings and presentations"
+    ],
+    "achievements": [
+      "Maintained high client satisfaction rate",
+      "Successfully delivered multiple projects on time",
+      "Built strong client relationships"
+    ]
+  }
+]

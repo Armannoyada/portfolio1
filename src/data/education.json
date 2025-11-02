@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "title": "BSc Computer Science",
+    "institution": "University",
+    "category": "Degree",
+    "start": "2022",
+    "end": "2025",
+    "level": 85,
+    "description": "Bachelor of Science in Computer Science with CGPA of 8.5/10. Focused on software development, data structures, algorithms, and modern web technologies.",
+    "tools": ["Programming", "Web Development", "Data Structures", "Algorithms", "Database Management"],
+    "link": "",
+    "achievements": [
+      "CGPA: 8.5/10",
+      "Strong foundation in computer science fundamentals",
+      "Completed multiple practical projects"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "12th Standard (HSC)",
+    "institution": "Maharashtra State Board",
+    "category": "Secondary Education",
+    "start": "2021",
+    "end": "2022",
+    "level": 65,
+    "description": "Higher Secondary Certificate (12th Standard) from Maharashtra State Board with focus on Science stream.",
+    "tools": ["Physics", "Chemistry", "Mathematics", "Computer Science"],
+    "link": "",
+    "achievements": [
+      "Percentage: 65%",
+      "Science Stream",
+      "Completed with Maharashtra State Board"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "10th Standard (SSC)",
+    "institution": "Maharashtra State Board",
+    "category": "Secondary Education",
+    "start": "2019",
+    "end": "2020",
+    "level": 82,
+    "description": "Secondary School Certificate (10th Standard) from Maharashtra State Board with strong academic performance.",
+    "tools": ["Mathematics", "Science", "English", "Social Studies"],
+    "link": "",
+    "achievements": [
+      "Percentage: 82.40%",
+      "Good academic performance",
+      "Strong foundation in core subjects"
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "JavaScript",
+    "category": "Programming Language",
+    "start": "2023",
+    "end": "2025",
+    "level": 65,
+    "description": "Solid understanding of modern JavaScript ES6+ features, DOM manipulation, async programming, and core language concepts.",
+    "tools": ["ES6+", "DOM", "Async/Await", "JSON", "APIs"],
+    "link": ""
+  },
+  {
+    "id": 2,
+    "title": "React.js",
+    "category": "Frontend Framework",
+    "start": "2024",
+    "end": "2025",
+    "level": 60,
+    "description": "Building dynamic, component-based web applications with React. Experience with hooks, state management, and modern React patterns.",
+    "tools": ["React Hooks", "Components", "JSX", "React Router", "Props"],
+    "link": ""
+  },
+  {
+    "id": 3,
+    "title": "CSS",
+    "category": "Styling",
+    "start": "2024",
+    "end": "2025",
+    "level": 65,
+    "description": "Crafting responsive, modern layouts with CSS3. Experience with Flexbox, Grid, animations, and utility-first frameworks.",
+    "tools": ["CSS3", "Flexbox", "Grid", "Tailwind CSS", "Responsive Design"],
+    "link": ""
+  },
+  {
+    "id": 4,
+    "title": "UI/UX Design",
+    "category": "Design",
+    "start": "2024",
+    "end": "2025",
+    "level": 80,
+    "description": "Creating user-centered designs with focus on usability, accessibility, and modern aesthetics. Strong grasp of design principles and user psychology.",
+    "tools": ["Design Systems", "Wireframing", "Prototyping", "User Research", "Accessibility"],
+    "link": ""
+  },
+  {
+    "id": 5,
+    "title": "Figma",
+    "category": "Design Tool",
+    "start": "2024",
+    "end": "2025",
+    "level": 80,
+    "description": "Advanced proficiency in Figma for UI design, prototyping, design systems, and collaborative design workflows.",
+    "tools": ["Prototyping", "Auto Layout", "Components", "Variants", "Design Systems"],
+    "link": ""
+  },
+  {
+    "id": 6,
+    "title": "Adobe XD",
+    "category": "Design Tool",
+    "start": "2024",
+    "end": "2025",
+    "level": 85,
+    "description": "Expert-level skills in Adobe XD for creating interactive prototypes, design specifications, and seamless design-to-development handoffs.",
+    "tools": ["Prototyping", "Repeat Grid", "Components", "Plugins", "Collaboration"],
+    "link": ""
+  }
+]
